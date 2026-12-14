@@ -2,7 +2,8 @@
 
 一个棋类玩法实验项目的**精选可复用源码**。主玩法是 3–49 路可调方盘 + 自定义地形模板（围棋 / 五子棋双规则），另有三角形、六边形特殊棋盘与一套环形坐标记谱；`vision/` 下是视野机制的七版原型与结论。
 
-> 在线试玩（地形模板编辑器 + 自由布局，浏览器直接打开）：见分享站部署链接；本地可直接打开 [`showcase-site/play/index.html`](showcase-site/play/index.html)。
+> **在线试玩（地形模板编辑器 + 自由布局，浏览器直接打开）**：<https://ouczhq.github.io/dianqi-terrain-kit/>
+> （进入页面后点「立即试玩」，或直接打开 `/play/`；本地可打开 [`showcase-site/play/index.html`](showcase-site/play/index.html)。）
 >
 > 本仓库是**精选子集**，不是完整的 Godot 工程：不含主菜单场景、安卓工程、联机服务端、打包脚本与密钥。GDScript 核心层可直接拷进你自己的 Godot 4.7 工程；UI 层仅作实现参考。
 
