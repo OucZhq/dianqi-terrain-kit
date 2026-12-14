@@ -1,0 +1,19 @@
+# Godot
+.godot/
+*.import
+*.uid
+export/
+build/
+
+# OS / 编辑器
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# 本地存档与密钥
+terrain_library.json
+*.keystore
+*.jks
+.env
+.env.*
