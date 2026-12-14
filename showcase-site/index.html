@@ -446,16 +446,20 @@ footer .f-line{margin-bottom:6px}
   </div>
 </section>
 
-<!-- ============ QQ ============ -->
-<section id="qq">
+<!-- ============ 反馈 / 源码 ============ -->
+<section id="feedback">
   <div class="wrap">
     <div class="qq-card">
-      <img src="assets/shots/qq_group.png" alt="QQ 群二维码" loading="lazy">
+      <div style="width:132px;height:132px;flex:none;border-radius:14px;background:var(--green-soft);border:1px solid #c7ddd1;display:flex;align-items:center;justify-content:center">
+        <svg viewBox="0 0 16 16" width="64" height="64" fill="#235043" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+      </div>
       <div>
-        <h3>试玩反馈 / 交流 QQ 群</h3>
-        <p>玩的时候遇到 bug、想交流地形设计，或想把这套规则搬到自己的游戏里，欢迎进群。</p>
-        <p><span class="qq-num">1138626996</span><button class="copy-btn" id="copyQq">复制群号</button></p>
-        <p style="font-size:13px">入群问题：“山的外观是”　答案：<b>上三角，上石青下石绿</b></p>
+        <h3>问题反馈 / 源码交流</h3>
+        <p>试玩遇到 bug、想交流地形设计，或想把这套规则移植到自己的游戏里，欢迎在 GitHub 提 Issue 或直接查看源码。</p>
+        <div class="src-actions" style="margin-top:12px">
+          <a class="btn btn-primary" href="https://github.com/OucZhq/dianqi-terrain-kit/issues" target="_blank" rel="noopener">前往 GitHub Issues ↗</a>
+          <a class="btn btn-ghost" href="https://github.com/OucZhq/dianqi-terrain-kit" target="_blank" rel="noopener">源码仓库 ↗</a>
+        </div>
       </div>
     </div>
   </div>
@@ -482,20 +486,6 @@ footer .f-line{margin-bottom:6px}
   function closeLb(){lb.classList.remove('open');lbImg.src='';}
   lb.addEventListener('click',closeLb);
   document.addEventListener('keydown',function(e){if(e.key==='Escape')closeLb();});
-
-  // 复制群号
-  var btn=document.getElementById('copyQq');
-  btn.addEventListener('click',function(){
-    var num='1138626996';
-    function ok(){btn.textContent='已复制 ✓';setTimeout(function(){btn.textContent='复制群号';},1800);}
-    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(num).then(ok).catch(fallback);}
-    else fallback();
-    function fallback(){
-      var ta=document.createElement('textarea');ta.value=num;document.body.appendChild(ta);ta.select();
-      try{document.execCommand('copy');ok();}catch(e){}
-      document.body.removeChild(ta);
-    }
-  });
 })();
 </script>
 </body>

@@ -184,4 +184,4 @@ JavaScript 版无外部依赖，可直接在浏览器 / Node 中复用 `web-js/p
 ## 说明
 
 - 这是个人项目的归档代码，按「现状」提供，没有配套技术支持承诺；但欢迎 Issue 交流。
-- 反馈 QQ 群：1138626996（入群问题答案：上三角，上石青下石绿）。
+- 问题反馈 / 交流：请使用 [GitHub Issues](https://github.com/OucZhq/dianqi-terrain-kit/issues)。早期版本内曾内置 QQ 反馈群，该群已停止维护，请勿再按旧源码中的群号加入。
